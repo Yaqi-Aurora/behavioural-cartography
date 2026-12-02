@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "behavioural-cartography"
+version = "1.0.0"
+description = "Behavioural cartography of two-player normal-form games (On the Geometry of Games and Their Solvers)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+dependencies = [
+  "numpy>=1.23",
+  "scipy>=1.10",
+  "pandas>=2.0",
+  "torch>=2.0",
+]
+
+[tool.setuptools]
+packages = ["behavioural_cartography"]
